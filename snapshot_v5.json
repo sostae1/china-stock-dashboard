@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 10:23:13",
+  "updated_at": "2026-12-07 20:42:15",
   "month_top": [
     {
       "rank": 1,
@@ -781,6 +781,28 @@
       "reason": "2.04",
       "price": 1.96,
       "today_pct": 5.95,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "*ST美丽",
+      "code": "000010",
+      "change_pct": 5.49,
+      "board_name": "1.00",
+      "reason": "1.00",
+      "price": 0.96,
+      "today_pct": 5.49,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "ST东时",
+      "code": "603377",
+      "change_pct": 5.05,
+      "board_name": "3.05",
+      "reason": "3.05",
+      "price": 2.91,
+      "today_pct": 5.05,
       "limit_time": "09:30:00",
       "continuous_limit_up_count": 1
     }
