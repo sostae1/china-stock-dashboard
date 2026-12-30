@@ -1,6 +1,1106 @@
 {
-  "updated_at": "2026-12-30 08:24:04",
-  "month_top": [],
-  "zt_today": [],
-  "sector_hot": []
+  "updated_at": "2026-12-30 15:00:06",
+  "month_top": [
+    {
+      "rank": 1,
+      "name": "*ST航图",
+      "code": "688066",
+      "pct": 20.0,
+      "price": 0.96,
+      "board": "0.96",
+      "reason": "0.96",
+      "today_pct": 20.0,
+      "base_price": 0.8
+    },
+    {
+      "rank": 2,
+      "name": "华盛锂电",
+      "code": "688353",
+      "pct": 11.94,
+      "price": 64.58,
+      "board": "69.23",
+      "reason": "69.23",
+      "today_pct": 11.94,
+      "base_price": 57.69
+    },
+    {
+      "rank": 3,
+      "name": "ST龙元",
+      "code": "600491",
+      "pct": 10.48,
+      "price": 1.16,
+      "board": "1.16",
+      "reason": "1.16",
+      "today_pct": 10.48,
+      "base_price": 1.05
+    },
+    {
+      "rank": 4,
+      "name": "*ST国中",
+      "code": "600187",
+      "pct": 10.45,
+      "price": 0.74,
+      "board": "0.74",
+      "reason": "0.74",
+      "today_pct": 10.45,
+      "base_price": 0.67
+    },
+    {
+      "rank": 5,
+      "name": "广田集团",
+      "code": "002482",
+      "pct": 10.43,
+      "price": 1.27,
+      "board": "1.27",
+      "reason": "1.27",
+      "today_pct": 10.43,
+      "base_price": 1.15
+    },
+    {
+      "rank": 6,
+      "name": "*ST春兴",
+      "code": "002547",
+      "pct": 10.29,
+      "price": 1.5,
+      "board": "1.50",
+      "reason": "1.50",
+      "today_pct": 10.29,
+      "base_price": 1.36
+    },
+    {
+      "rank": 7,
+      "name": "亚泰集团",
+      "code": "600881",
+      "pct": 10.17,
+      "price": 1.3,
+      "board": "1.30",
+      "reason": "1.30",
+      "today_pct": 10.17,
+      "base_price": 1.18
+    },
+    {
+      "rank": 8,
+      "name": "国安股份",
+      "code": "000839",
+      "pct": 10.17,
+      "price": 2.6,
+      "board": "2.60",
+      "reason": "2.60",
+      "today_pct": 10.17,
+      "base_price": 2.36
+    },
+    {
+      "rank": 9,
+      "name": "金 融 街",
+      "code": "000402",
+      "pct": 10.12,
+      "price": 1.85,
+      "board": "1.85",
+      "reason": "1.85",
+      "today_pct": 10.12,
+      "base_price": 1.68
+    },
+    {
+      "rank": 10,
+      "name": "中铝国际",
+      "code": "601068",
+      "pct": 10.08,
+      "price": 3.93,
+      "board": "3.93",
+      "reason": "3.93",
+      "today_pct": 10.08,
+      "base_price": 3.57
+    },
+    {
+      "rank": 11,
+      "name": "东华能源",
+      "code": "002221",
+      "pct": 10.07,
+      "price": 2.95,
+      "board": "2.95",
+      "reason": "2.95",
+      "today_pct": 10.07,
+      "base_price": 2.68
+    },
+    {
+      "rank": 12,
+      "name": "宏柏新材",
+      "code": "605366",
+      "pct": 10.06,
+      "price": 7.99,
+      "board": "7.99",
+      "reason": "7.99",
+      "today_pct": 10.06,
+      "base_price": 7.26
+    },
+    {
+      "rank": 13,
+      "name": "科安达",
+      "code": "002972",
+      "pct": 10.05,
+      "price": 10.95,
+      "board": "10.95",
+      "reason": "10.95",
+      "today_pct": 10.05,
+      "base_price": 9.95
+    },
+    {
+      "rank": 14,
+      "name": "万和电气",
+      "code": "002543",
+      "pct": 10.05,
+      "price": 6.57,
+      "board": "6.57",
+      "reason": "6.57",
+      "today_pct": 10.05,
+      "base_price": 5.97
+    },
+    {
+      "rank": 15,
+      "name": "中国海诚",
+      "code": "002116",
+      "pct": 10.05,
+      "price": 6.68,
+      "board": "6.68",
+      "reason": "6.68",
+      "today_pct": 10.05,
+      "base_price": 6.07
+    }
+  ],
+  "zt_today": [
+    {
+      "name": "*ST航图",
+      "code": "688066",
+      "change_pct": 20.0,
+      "board_name": "0.96",
+      "reason": "0.96",
+      "price": 0.96,
+      "today_pct": 20.0,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "华盛锂电",
+      "code": "688353",
+      "change_pct": 11.94,
+      "board_name": "69.23",
+      "reason": "69.23",
+      "price": 64.58,
+      "today_pct": 11.94,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "ST龙元",
+      "code": "600491",
+      "change_pct": 10.48,
+      "board_name": "1.16",
+      "reason": "1.16",
+      "price": 1.16,
+      "today_pct": 10.48,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "*ST国中",
+      "code": "600187",
+      "change_pct": 10.45,
+      "board_name": "0.74",
+      "reason": "0.74",
+      "price": 0.74,
+      "today_pct": 10.45,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "广田集团",
+      "code": "002482",
+      "change_pct": 10.43,
+      "board_name": "1.27",
+      "reason": "1.27",
+      "price": 1.27,
+      "today_pct": 10.43,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "*ST春兴",
+      "code": "002547",
+      "change_pct": 10.29,
+      "board_name": "1.50",
+      "reason": "1.50",
+      "price": 1.5,
+      "today_pct": 10.29,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "亚泰集团",
+      "code": "600881",
+      "change_pct": 10.17,
+      "board_name": "1.30",
+      "reason": "1.30",
+      "price": 1.3,
+      "today_pct": 10.17,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "国安股份",
+      "code": "000839",
+      "change_pct": 10.17,
+      "board_name": "2.60",
+      "reason": "2.60",
+      "price": 2.6,
+      "today_pct": 10.17,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "金 融 街",
+      "code": "000402",
+      "change_pct": 10.12,
+      "board_name": "1.85",
+      "reason": "1.85",
+      "price": 1.85,
+      "today_pct": 10.12,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "中铝国际",
+      "code": "601068",
+      "change_pct": 10.08,
+      "board_name": "3.93",
+      "reason": "3.93",
+      "price": 3.93,
+      "today_pct": 10.08,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "东华能源",
+      "code": "002221",
+      "change_pct": 10.07,
+      "board_name": "2.95",
+      "reason": "2.95",
+      "price": 2.95,
+      "today_pct": 10.07,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "宏柏新材",
+      "code": "605366",
+      "change_pct": 10.06,
+      "board_name": "7.99",
+      "reason": "7.99",
+      "price": 7.99,
+      "today_pct": 10.06,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "科安达",
+      "code": "002972",
+      "change_pct": 10.05,
+      "board_name": "10.95",
+      "reason": "10.95",
+      "price": 10.95,
+      "today_pct": 10.05,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "万和电气",
+      "code": "002543",
+      "change_pct": 10.05,
+      "board_name": "6.57",
+      "reason": "6.57",
+      "price": 6.57,
+      "today_pct": 10.05,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "中国海诚",
+      "code": "002116",
+      "change_pct": 10.05,
+      "board_name": "6.68",
+      "reason": "6.68",
+      "price": 6.68,
+      "today_pct": 10.05,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "鼎胜新材",
+      "code": "603876",
+      "change_pct": 10.04,
+      "board_name": "12.27",
+      "reason": "12.27",
+      "price": 12.27,
+      "today_pct": 10.04,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "滨海能源",
+      "code": "000695",
+      "change_pct": 10.04,
+      "board_name": "11.40",
+      "reason": "11.40",
+      "price": 11.4,
+      "today_pct": 10.04,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "天地源",
+      "code": "600665",
+      "change_pct": 10.04,
+      "board_name": "3.07",
+      "reason": "3.07",
+      "price": 3.07,
+      "today_pct": 10.04,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "深华发Ａ",
+      "code": "000020",
+      "change_pct": 10.03,
+      "board_name": "9.65",
+      "reason": "9.65",
+      "price": 9.65,
+      "today_pct": 10.03,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "信隆健康",
+      "code": "002105",
+      "change_pct": 10.02,
+      "board_name": "5.05",
+      "reason": "5.05",
+      "price": 5.05,
+      "today_pct": 10.02,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "启明星辰",
+      "code": "002439",
+      "change_pct": 10.02,
+      "board_name": "21.30",
+      "reason": "21.30",
+      "price": 21.3,
+      "today_pct": 10.02,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "中新赛克",
+      "code": "002912",
+      "change_pct": 10.02,
+      "board_name": "28.44",
+      "reason": "28.44",
+      "price": 28.44,
+      "today_pct": 10.02,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "吉大正元",
+      "code": "003029",
+      "change_pct": 10.02,
+      "board_name": "28.56",
+      "reason": "28.56",
+      "price": 28.56,
+      "today_pct": 10.02,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "章源钨业",
+      "code": "002378",
+      "change_pct": 10.01,
+      "board_name": "16.70",
+      "reason": "16.70",
+      "price": 16.7,
+      "today_pct": 10.01,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "恩捷股份",
+      "code": "002812",
+      "change_pct": 10.01,
+      "board_name": "43.29",
+      "reason": "43.29",
+      "price": 43.29,
+      "today_pct": 10.01,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "石大胜华",
+      "code": "603026",
+      "change_pct": 10.01,
+      "board_name": "48.35",
+      "reason": "48.35",
+      "price": 48.35,
+      "today_pct": 10.01,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "天普股份",
+      "code": "605255",
+      "change_pct": 10.0,
+      "board_name": "29.81",
+      "reason": "29.81",
+      "price": 29.81,
+      "today_pct": 10.0,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "龙蟠科技",
+      "code": "603906",
+      "change_pct": 10.0,
+      "board_name": "17.05",
+      "reason": "17.05",
+      "price": 17.05,
+      "today_pct": 10.0,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "勘设股份",
+      "code": "603458",
+      "change_pct": 10.0,
+      "board_name": "7.04",
+      "reason": "7.04",
+      "price": 7.04,
+      "today_pct": 10.0,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "*ST集友",
+      "code": "603429",
+      "change_pct": 10.0,
+      "board_name": "5.61",
+      "reason": "5.61",
+      "price": 5.61,
+      "today_pct": 10.0,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "夏厦精密",
+      "code": "001306",
+      "change_pct": 10.0,
+      "board_name": "71.28",
+      "reason": "71.28",
+      "price": 71.28,
+      "today_pct": 10.0,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "中南股份",
+      "code": "000717",
+      "change_pct": 10.0,
+      "board_name": "1.87",
+      "reason": "1.87",
+      "price": 1.87,
+      "today_pct": 10.0,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "中成股份",
+      "code": "000151",
+      "change_pct": 10.0,
+      "board_name": "9.13",
+      "reason": "9.13",
+      "price": 9.13,
+      "today_pct": 10.0,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "法狮龙",
+      "code": "605318",
+      "change_pct": 10.0,
+      "board_name": "94.20",
+      "reason": "94.20",
+      "price": 94.2,
+      "today_pct": 10.0,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "国城矿业",
+      "code": "000688",
+      "change_pct": 9.99,
+      "board_name": "19.70",
+      "reason": "19.70",
+      "price": 19.7,
+      "today_pct": 9.99,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "盛龙股份",
+      "code": "001257",
+      "change_pct": 9.99,
+      "board_name": "18.93",
+      "reason": "18.93",
+      "price": 18.93,
+      "today_pct": 9.99,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "电科数字",
+      "code": "600850",
+      "change_pct": 9.99,
+      "board_name": "16.95",
+      "reason": "16.95",
+      "price": 16.95,
+      "today_pct": 9.99,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "榕基软件",
+      "code": "002474",
+      "change_pct": 9.99,
+      "board_name": "7.60",
+      "reason": "7.60",
+      "price": 7.6,
+      "today_pct": 9.99,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "横店影视",
+      "code": "603103",
+      "change_pct": 9.98,
+      "board_name": "19.50",
+      "reason": "19.50",
+      "price": 19.5,
+      "today_pct": 9.98,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "丰元股份",
+      "code": "002805",
+      "change_pct": 9.98,
+      "board_name": "13.45",
+      "reason": "13.45",
+      "price": 13.45,
+      "today_pct": 9.98,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "中国一重",
+      "code": "601106",
+      "change_pct": 9.96,
+      "board_name": "2.87",
+      "reason": "2.87",
+      "price": 2.87,
+      "today_pct": 9.96,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "古汉医药",
+      "code": "000590",
+      "change_pct": 9.95,
+      "board_name": "8.07",
+      "reason": "8.07",
+      "price": 8.07,
+      "today_pct": 9.95,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "时代万恒",
+      "code": "600241",
+      "change_pct": 9.94,
+      "board_name": "7.63",
+      "reason": "7.63",
+      "price": 7.63,
+      "today_pct": 9.94,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "*ST英飞",
+      "code": "002528",
+      "change_pct": 9.91,
+      "board_name": "4.66",
+      "reason": "4.66",
+      "price": 4.66,
+      "today_pct": 9.91,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "ST云网",
+      "code": "002306",
+      "change_pct": 9.88,
+      "board_name": "0.89",
+      "reason": "0.89",
+      "price": 0.89,
+      "today_pct": 9.88,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "ST云城",
+      "code": "600239",
+      "change_pct": 7.95,
+      "board_name": "0.97",
+      "reason": "0.97",
+      "price": 0.95,
+      "today_pct": 7.95,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "*ST西旅",
+      "code": "000610",
+      "change_pct": 6.2,
+      "board_name": "6.92",
+      "reason": "6.92",
+      "price": 6.68,
+      "today_pct": 6.2,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "ST信安",
+      "code": "688201",
+      "change_pct": 5.42,
+      "board_name": "11.72",
+      "reason": "11.72",
+      "price": 10.3,
+      "today_pct": 5.42,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "*ST天宜",
+      "code": "688033",
+      "change_pct": 5.31,
+      "board_name": "2.48",
+      "reason": "2.48",
+      "price": 2.18,
+      "today_pct": 5.31,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "ST合力泰",
+      "code": "002217",
+      "change_pct": 5.26,
+      "board_name": "1.05",
+      "reason": "1.05",
+      "price": 1.0,
+      "today_pct": 5.26,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "*ST宝馨",
+      "code": "002514",
+      "change_pct": 5.13,
+      "board_name": "1.72",
+      "reason": "1.72",
+      "price": 1.64,
+      "today_pct": 5.13,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    },
+    {
+      "name": "ST中珠",
+      "code": "600568",
+      "change_pct": 4.9,
+      "board_name": "1.57",
+      "reason": "1.57",
+      "price": 1.5,
+      "today_pct": 4.9,
+      "limit_time": "09:30:00",
+      "continuous_limit_up_count": 1
+    }
+  ],
+  "sector_hot": [
+    {
+      "name": "0.96",
+      "score": 30,
+      "pct": 20.0,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "69.23",
+      "score": 30,
+      "pct": 11.94,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "1.16",
+      "score": 30,
+      "pct": 10.48,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "0.74",
+      "score": 30,
+      "pct": 10.45,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "1.27",
+      "score": 30,
+      "pct": 10.43,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "1.50",
+      "score": 30,
+      "pct": 10.29,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "1.30",
+      "score": 30,
+      "pct": 10.17,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "2.60",
+      "score": 30,
+      "pct": 10.17,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "1.85",
+      "score": 30,
+      "pct": 10.12,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "3.93",
+      "score": 30,
+      "pct": 10.08,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "2.95",
+      "score": 30,
+      "pct": 10.07,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "7.99",
+      "score": 30,
+      "pct": 10.06,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "10.95",
+      "score": 30,
+      "pct": 10.05,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "6.57",
+      "score": 30,
+      "pct": 10.05,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "6.68",
+      "score": 30,
+      "pct": 10.05,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "12.27",
+      "score": 30,
+      "pct": 10.04,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "11.40",
+      "score": 30,
+      "pct": 10.04,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "3.07",
+      "score": 30,
+      "pct": 10.04,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "9.65",
+      "score": 30,
+      "pct": 10.03,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "5.05",
+      "score": 30,
+      "pct": 10.02,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "21.30",
+      "score": 30,
+      "pct": 10.02,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "28.44",
+      "score": 30,
+      "pct": 10.02,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "28.56",
+      "score": 30,
+      "pct": 10.02,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "16.70",
+      "score": 30,
+      "pct": 10.01,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "43.29",
+      "score": 30,
+      "pct": 10.01,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "48.35",
+      "score": 30,
+      "pct": 10.01,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "29.81",
+      "score": 30,
+      "pct": 10.0,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "17.05",
+      "score": 30,
+      "pct": 10.0,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "7.04",
+      "score": 30,
+      "pct": 10.0,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "5.61",
+      "score": 30,
+      "pct": 10.0,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "71.28",
+      "score": 30,
+      "pct": 10.0,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "1.87",
+      "score": 30,
+      "pct": 10.0,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "9.13",
+      "score": 30,
+      "pct": 10.0,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "94.20",
+      "score": 30,
+      "pct": 10.0,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "19.70",
+      "score": 30,
+      "pct": 9.99,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "18.93",
+      "score": 30,
+      "pct": 9.99,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "16.95",
+      "score": 30,
+      "pct": 9.99,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "7.60",
+      "score": 30,
+      "pct": 9.99,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "19.50",
+      "score": 30,
+      "pct": 9.98,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    },
+    {
+      "name": "13.45",
+      "score": 30,
+      "pct": 9.98,
+      "main_net": 0.0,
+      "limit_up_count": 1,
+      "phase": "",
+      "max_continuous": 0
+    }
+  ]
 }
